@@ -13,10 +13,10 @@ header:
 
 * November 21st, 2026 – First call for papers.
 * December 21st, 2026 – Second call for papers.
-* January 5th, 2027: Direct submission deadline.
+* January 19th, 2027: Direct submission deadline.
 * TBA: ARR submission deadline.
-* February 6th, 2027: Notification of acceptance.
-* March 5th, 2027: Camera Ready Papers due.
+* February 10th, 2027: Notification of acceptance.
+* March 19th, 2027: Camera Ready Papers due.
 * May 9-14th, 2027: COLING in Macau, China.
 
 
