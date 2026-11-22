@@ -15,6 +15,7 @@ header:
 ## News
 
 **Oct 14**: WASSA will be colocated with COLING in Macau, between May 9-14, 2027
+
 **Nov 21**: The call for paper is out. You can submit your paper at through our [OpenReview website](https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/WASSA).
 
 
