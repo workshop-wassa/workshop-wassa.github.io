@@ -1,7 +1,7 @@
 ---
 layout: splash
 permalink: /
-excerpt: "WASSA at COLING 2027<br/> Macau, China - May 9-14th"
+excerpt: "WASSA at COLING 2027<br/> Macau, China - May 14th"
 layout: single
 classes: wide
 header:
@@ -14,10 +14,11 @@ header:
 
 ## News
 
+**Dec 14**: WASSA will be held on May 14th.
+
+**Nov 21**: The call for paper is out. You can submit your paper (deadline Jan. 19, 2027) through our [OpenReview website](https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/WASSA). We also welcome ARR commitments (deadline Feb. 2, 2027) through [OpenReview commit website](https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/WASSA_ARR_Commitment).
+
 **Oct 14**: WASSA will be colocated with COLING in Macau, between May 9-14, 2027
-
-**Nov 21**: The call for paper is out. You can submit your paper at through our [OpenReview website](https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/WASSA).
-
 
 ### Invited Speaker
 TBA

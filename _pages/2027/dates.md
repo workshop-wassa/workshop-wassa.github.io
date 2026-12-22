@@ -17,7 +17,7 @@ header:
 * February 2nd, 2027: ARR submission deadline.
 * February 10th, 2027: Notification of acceptance.
 * March 19th, 2027: Camera Ready Papers due.
-* May 9-14th, 2027: COLING in Macau, China.
+* May 14th, 2027: COLING in Macau, China.
 
 
 All deadlines are AoE.
